@@ -1,8 +1,10 @@
 # Energoszok
 
-deploy:
-npm run build          
-npm run deploy
+release:
+npm run release
+
+pushdev:
+npm run pushdev
 
 React + Vite
 
