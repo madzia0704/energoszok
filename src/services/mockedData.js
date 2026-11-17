@@ -25,11 +25,16 @@ import tytan from "../assets/images/products/TYTAN.png";
 import wegielorzech from "../assets/images/products/wegielorzech.png";
 import wilk from "../assets/images/products/wilk.webp";
 
+import barlinek from "../assets/images/products/barlinek.jpeg";
+import litwa from "../assets/images/products/litwa.jpeg";
+import diamentpellet from "../assets/images/products/diamentpellet.jpeg";
+import diamentgroszek from "../assets/images/products/diamentgroszek.jpeg";
+
 export const products = [
    {
     image: fiolet,
     name: "Groszek PLUS",
-    price: "2349 ZŁ",
+    price: "2329 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -39,10 +44,22 @@ export const products = [
       { name: "Spiekalność", value: "RI=0" },
     ],
   },  {
+    image: diamentgroszek,
+    name: "Groszek DIAMENT",
+    price: "2269 ZŁ",
+    isAvailable: true,
+    descr: [
+      { name: "Wartość opałowa", value: "26-27 MJ/kg" },
+      { name: "Granulacja", value: "5-25mm" },
+      { name: "Zawartość popiołu", value: "2-5%" },
+      { name: "Zawartość siarki", value: "maks. 0,4-0,6%" },
+      { name: "Spiekalność", value: "RI=0-3" },
+    ],
+  },  {
     image: wilk,
     name: "Groszek WILK",
     price: "2199 ZŁ",
-    isAvailable: true,
+    isAvailable: false,
     descr: [
       { name: "Wartość opałowa", value: "26-29 MJ/kg" },
       { name: "Granulacja", value: "5-25mm" },
@@ -53,7 +70,7 @@ export const products = [
   },  {
     image: heros,
     name: "Węgiel Groszek HEROS",
-    price: "2369 ZŁ",
+    price: "2289 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -66,7 +83,7 @@ export const products = [
   },  {
     image: hades,
     name: "Węgiel Groszek HADES",
-    price: "2349 ZŁ",
+    price: "2249 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-28 MJ/kg" },
@@ -79,7 +96,7 @@ export const products = [
   },  {
     image: haos,
     name: "Węgiel ORZECH HAOS",
-    price: "2350 ZŁ",
+    price: "2269 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "29-26 MJ/kg" },
@@ -106,7 +123,7 @@ export const products = [
   {
     image: orzech,
     name: "ORZECH PREMIUM PLUS",
-    price: "2349 ZŁ",
+    price: "2329 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "30 MJ/kg" },
@@ -118,7 +135,7 @@ export const products = [
   {
     image: plk,
     name: "Groszek PLUS",
-    price: "2199 ZŁ",
+    price: "1999 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-28 MJ/kg" },
@@ -144,7 +161,7 @@ export const products = [
   {
     image: img5,
     name: "Ekogroszek GOLD",
-    price: "2399 ZŁ",
+    price: "2189 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -156,8 +173,8 @@ export const products = [
   {
     image: excellent,
     name: "PELLET drzewny EXCELLENT SELECTION",
-    price: "2299 zł/paleta",
-    isAvailable: true,
+    price: "1999 zł/paleta",
+    isAvailable: false,
     descr: [
       { name: "Wartość opałowa", value: ">18 MJ/kg" },
       { name: "Średnica", value: "6mm" },
@@ -165,9 +182,31 @@ export const products = [
       { name: "Wilgotność", value: "poniżej 6%" },
     ],
   }, {
-    image: premiumselection,
-    name: "PELLET drzewny PREMIUM SELECTION",
-    price: "2249 zł/paleta",
+    image: barlinek,
+    name: "PELLET drzewny BARLINEK",
+    price: "2430 zł/paleta 975kg",
+    isAvailable: true,
+    descr: [
+      { name: "Wartość opałowa", value: ">17,64 MJ/kg" },
+      { name: "Średnica", value: "6mm" },
+      { name: "Zawartość popiołu", value: "0.55%" },
+      { name: "Wilgotność", value: "poniżej 6%" },
+    ],
+  }, {
+    image: litwa,
+    name: "PELLET drzewny SM A1",
+    price: "2099 zł/paleta",
+    isAvailable: true,
+    descr: [
+      { name: "Wartość opałowa", value: ">17,64 MJ/kg" },
+      { name: "Średnica", value: "6mm" },
+      { name: "Zawartość popiołu", value: "0.55%" },
+      { name: "Wilgotność", value: "poniżej 6%" },
+    ],
+  },{
+    image: diamentpellet,
+    name: "PELLET drzewny DIAMENT A1",
+    price: "1849 zł/paleta",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">17,5 MJ/kg" },
@@ -175,11 +214,22 @@ export const products = [
       { name: "Zawartość popiołu", value: "0.55%" },
       { name: "Wilgotność", value: "poniżej 6%" },
     ],
-  }, {
+  },{
+    image: premiumselection,
+    name: "PELLET drzewny PREMIUM SELECTION",
+    price: "1849 zł/paleta",
+    isAvailable: false,
+    descr: [
+      { name: "Wartość opałowa", value: ">17,5 MJ/kg" },
+      { name: "Średnica", value: "6mm" },
+      { name: "Zawartość popiołu", value: "0.55%" },
+      { name: "Wilgotność", value: "poniżej 6%" },
+    ],
+  },{
     image: img9,
     name: "PELET drzewny FABICH",
-    price: "1599 zł/paleta",
-    isAvailable: false,
+    price: "1799 zł/paleta",
+    isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">16 MJ/kg" },
       { name: "Średnica", value: "6mm" },
@@ -238,7 +288,7 @@ export const products = [
   {
     image: ruf,
     name: "BRYKIET RUF",
-    price: "1100 ZŁ",
+    price: "1699 ZŁ",
     price2: " / paleta 960 kg",
     isAvailable: false,
     descr: [
@@ -389,4 +439,6 @@ export const products = [
   //       { name: "Zawartość siarki", value: "maks. 0,4%" }
   //     ]
   //   }
+  // hasło: Początek drogi.
+  // Brawo! To jest aktualny plik. Pamiętaj, aby zawsze pracować na aktualnej wersji, a nie na starym zepsutym pliku.
 ];
