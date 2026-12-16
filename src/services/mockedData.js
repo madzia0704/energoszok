@@ -34,7 +34,7 @@ export const products = [
    {
     image: fiolet,
     name: "Groszek PLUS",
-    price: "2329 ZŁ",
+    price: "1959 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -46,7 +46,7 @@ export const products = [
   },  {
     image: diamentgroszek,
     name: "Groszek DIAMENT",
-    price: "2269 ZŁ",
+    price: "1949 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-27 MJ/kg" },
@@ -58,8 +58,8 @@ export const products = [
   },  {
     image: wilk,
     name: "Groszek WILK",
-    price: "2199 ZŁ",
-    isAvailable: false,
+    price: "1899 ZŁ",
+    isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-29 MJ/kg" },
       { name: "Granulacja", value: "5-25mm" },
@@ -70,7 +70,7 @@ export const products = [
   },  {
     image: heros,
     name: "Węgiel Groszek HEROS",
-    price: "2289 ZŁ",
+    price: "1919 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -83,7 +83,7 @@ export const products = [
   },  {
     image: hades,
     name: "Węgiel Groszek HADES",
-    price: "2249 ZŁ",
+    price: "1899 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-28 MJ/kg" },
@@ -96,7 +96,7 @@ export const products = [
   },  {
     image: haos,
     name: "Węgiel ORZECH HAOS",
-    price: "2269 ZŁ",
+    price: "1919 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "29-26 MJ/kg" },
@@ -123,7 +123,7 @@ export const products = [
   {
     image: orzech,
     name: "ORZECH PREMIUM PLUS",
-    price: "2329 ZŁ",
+    price: "1959 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "30 MJ/kg" },
@@ -135,7 +135,7 @@ export const products = [
   {
     image: plk,
     name: "Groszek PLUS",
-    price: "1999 ZŁ",
+    price: "1888 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "26-28 MJ/kg" },
@@ -161,7 +161,7 @@ export const products = [
   {
     image: img5,
     name: "Ekogroszek GOLD",
-    price: "2189 ZŁ",
+    price: "1969 ZŁ",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "27-29 MJ/kg" },
@@ -173,8 +173,8 @@ export const products = [
   {
     image: excellent,
     name: "PELLET drzewny EXCELLENT SELECTION",
-    price: "1999 zł/paleta",
-    isAvailable: false,
+    price: "1889 zł/paleta",
+    isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">18 MJ/kg" },
       { name: "Średnica", value: "6mm" },
@@ -184,7 +184,7 @@ export const products = [
   }, {
     image: barlinek,
     name: "PELLET drzewny BARLINEK",
-    price: "2430 zł/paleta 975kg",
+    price: "1919 zł/paleta 975kg",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">17,64 MJ/kg" },
@@ -196,7 +196,7 @@ export const products = [
     image: litwa,
     name: "PELLET drzewny SM A1",
     price: "2099 zł/paleta",
-    isAvailable: true,
+    isAvailable: false,
     descr: [
       { name: "Wartość opałowa", value: ">17,64 MJ/kg" },
       { name: "Średnica", value: "6mm" },
@@ -206,7 +206,7 @@ export const products = [
   },{
     image: diamentpellet,
     name: "PELLET drzewny DIAMENT A1",
-    price: "1849 zł/paleta",
+    price: "1689 zł/paleta",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">17,5 MJ/kg" },
@@ -217,8 +217,8 @@ export const products = [
   },{
     image: premiumselection,
     name: "PELLET drzewny PREMIUM SELECTION",
-    price: "1849 zł/paleta",
-    isAvailable: false,
+    price: "1749 zł/paleta",
+    isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">17,5 MJ/kg" },
       { name: "Średnica", value: "6mm" },
@@ -228,7 +228,7 @@ export const products = [
   },{
     image: img9,
     name: "PELET drzewny FABICH",
-    price: "1799 zł/paleta",
+    price: "1699 zł/paleta",
     isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: ">16 MJ/kg" },
@@ -290,7 +290,7 @@ export const products = [
     name: "BRYKIET RUF",
     price: "1699 ZŁ",
     price2: " / paleta 960 kg",
-    isAvailable: false,
+    isAvailable: true,
     descr: [
       { name: "Wartość opałowa", value: "18 MJ" },
       { name: "Zastosowanie", value: "Do większości kotłów" },
@@ -439,6 +439,5 @@ export const products = [
   //       { name: "Zawartość siarki", value: "maks. 0,4%" }
   //     ]
   //   }
-  // hasło: Początek drogi.
-  // Brawo! To jest aktualny plik. Pamiętaj, aby zawsze pracować na aktualnej wersji, a nie na starym zepsutym pliku.
-];
+  // hasło: Moo point
+  ];
